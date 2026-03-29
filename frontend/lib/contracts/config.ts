@@ -1,0 +1,2 @@
+export const CONTRACT_ADDRESS = "0x7ED2d5422D8C3a3ECDD55684b476f547BDC21778" as `0x${string}`;
+export const CHAIN_ID = 11155111;

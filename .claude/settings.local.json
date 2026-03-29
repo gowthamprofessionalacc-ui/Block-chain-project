@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(npx hardhat:*)",
+      "Bash(npx create-next-app@14 . --typescript --tailwind --eslint --app --src-dir=false --import-alias=\"@/*\" --no-turbopack --use-npm)",
+      "Bash(npx next:*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(cp /tmp/sensorseal-lib-backup/contracts/abi.ts \"E:/block chain project/frontend/lib/contracts/abi.ts\")",
+      "Bash(cp /tmp/sensorseal-lib-backup/contracts/config.ts \"E:/block chain project/frontend/lib/contracts/config.ts\")",
+      "Bash(curl -s http://localhost:3000/devices/register)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/dashboard)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/devices/register)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/devices/0)",
+      "Bash(curl -s http://localhost:3000/devices/0)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3001/)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3001/dashboard)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3001/devices/register)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3001/devices/0)",
+      "Bash(curl -s http://localhost:3001/)",
+      "Bash(curl -s -w \"\\\\n%{http_code}\" http://localhost:3001/)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3002/)",
+      "Bash(curl -s http://localhost:3002/)",
+      "Bash(pkill -f \"next dev\")",
+      "Bash(pkill -f \"next start\")",
+      "Bash(pkill -f \"hardhat node\")",
+      "Bash(find 'E:/block chain project/frontend/app' -type f \\\\\\(-name *.tsx -o -name *.ts \\\\\\))",
+      "Bash(find 'E:/block chain project/frontend/components' -type f -name *.tsx -o -name *.ts)",
+      "Bash(curl -s http://localhost:3000/dashboard)",
+      "Bash(npm run:*)",
+      "Bash(npx vercel:*)"
+    ]
+  }
+}
